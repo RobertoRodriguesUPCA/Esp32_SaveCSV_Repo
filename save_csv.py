@@ -15,8 +15,6 @@ from pathlib import Path
 import serial
 from serial.tools import list_ports
 
-
-
 DEFAULT_PORT = "COM3"
 BAUDRATE = 115200
 PROJECT_FOLDER = Path(__file__).resolve().parent
