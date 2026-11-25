@@ -1,0 +1,9 @@
+0.640	0.990	table_taps
+1.210	1.500	table_taps
+1.780	2.060	table_taps
+2.370	2.640	table_taps
+2.960	3.240	table_taps
+3.520	3.810	table_taps
+3.930	4.200	table_taps
+4.320	4.580	table_taps
+4.690	4.960	table_taps
