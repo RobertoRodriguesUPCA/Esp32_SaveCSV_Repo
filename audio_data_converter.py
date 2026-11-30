@@ -11,13 +11,13 @@ Uso:
     pip install numpy scipy soundfile
 
     # ESC-50 -> CSV (só as classes mapeadas em MAPA_CLASSES)
-    python esc50_para_dataset.py esc50 --esc50 ESC-50-master --out dataset_esc50
+    python audio_data_converter.py esc50 --esc50 ESC-50-master --out dataset_esc50
 
     # incluir as restantes classes do ESC-50 como "background" (classe 0)
-    python esc50_para_dataset.py esc50 --esc50 ESC-50-master --out dataset_esc50 --resto-como-background 4
+    python audio_data_converter.py esc50 --esc50 ESC-50-master --out dataset_esc50 --resto-como-background 4
 
     # CSV do ESP32 -> WAV
-    python esc50_para_dataset.py csv2wav --csv claps_001.csv --out claps_001.wav
+    python audio_data_converter.py csv2wav --csv claps_001.csv --out claps_001.wav
 """
 import argparse
 import csv
