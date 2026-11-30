@@ -1,3 +1,4 @@
-0.260	0.350	whistle
-0.910	3.140	whistle
-3.610	5.000	whistle
+0.000000	0.910000	background
+0.910000	2.895174	whistle
+2.895174	3.656388	background
+3.656388	5.000000	whistle
