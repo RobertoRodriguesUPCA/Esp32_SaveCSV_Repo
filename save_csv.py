@@ -19,7 +19,7 @@ DEFAULT_PORT = "COM3"
 BAUDRATE = 115200
 PROJECT_FOLDER = Path(__file__).resolve().parent
 CSV_HEADER = "recording_id,class_id,session,sample_rate_hz,start_sample,pcm_s16"
-CLASS_FILE_PREFIXES = {0: "background", 1: "claps", 2: "whistle", 3: "table taps"}
+CLASS_FILE_PREFIXES = {0: "background", 1: "claps", 2: "whistle", 3: "table_taps"}
 
 
 def send_command(port, command):
