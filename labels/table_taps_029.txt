@@ -1,0 +1,7 @@
+0.000000	2.240000	background
+2.240000	2.492000	table_taps
+2.492000	2.980000	background
+2.980000	3.168000	table_taps
+3.168000	4.276000	background
+4.276000	4.495000	table_taps
+4.495000	5.000000	background
