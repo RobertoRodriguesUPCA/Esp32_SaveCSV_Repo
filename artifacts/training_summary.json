@@ -1,0 +1,56 @@
+{
+  "model": "MLP 18-32-16-4, ReLU hidden layers",
+  "random_state": 42,
+  "training_iterations": 541,
+  "feature_columns": [
+    "rms",
+    "peak",
+    "zcr",
+    "crest_factor",
+    "frame_rms_mean",
+    "frame_rms_std",
+    "frame_rms_max",
+    "spectral_centroid_hz",
+    "spectral_bandwidth_hz",
+    "spectral_rolloff85_hz",
+    "spectral_flatness",
+    "spectral_entropy",
+    "band_0_250",
+    "band_250_500",
+    "band_500_1000",
+    "band_1000_2000",
+    "band_2000_4000",
+    "band_4000_8000"
+  ],
+  "class_ids": {
+    "background": 0,
+    "claps": 1,
+    "whistle": 2,
+    "table_taps": 3
+  },
+  "feature_config": {
+    "sample_rate_hz": 16000,
+    "window_samples": 8000,
+    "hop_samples": 4000,
+    "frame_size": 512,
+    "frame_hop": 256,
+    "band_edges_hz": [
+      0,
+      250,
+      500,
+      1000,
+      2000,
+      4000,
+      8001
+    ],
+    "epsilon": 1e-12,
+    "pcm_divisor": 32768.0,
+    "hann_window": "periodic",
+    "dc_removal": "per window, then per spectral frame"
+  },
+  "sklearn_version": "1.9.1",
+  "test_windows": 797,
+  "test_accuracy": 0.9360100376411543,
+  "test_macro_f1": 0.9082598940566876,
+  "evaluation_scope": "Retained labelled windows; continuous inference remains to be tested."
+}
