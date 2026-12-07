@@ -1,0 +1,92 @@
+{
+  "model_name": "RF20_d10_balanced",
+  "model_parameters": {
+    "bootstrap": true,
+    "ccp_alpha": 0.0,
+    "class_weight": "balanced",
+    "criterion": "gini",
+    "max_depth": 10,
+    "max_features": "sqrt",
+    "max_leaf_nodes": null,
+    "max_samples": null,
+    "min_impurity_decrease": 0.0,
+    "min_samples_leaf": 5,
+    "min_samples_split": 2,
+    "min_weight_fraction_leaf": 0.0,
+    "monotonic_cst": null,
+    "n_estimators": 20,
+    "n_jobs": -1,
+    "oob_score": false,
+    "random_state": 1,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "sample_rate_hz": 16000,
+  "window_samples": 1024,
+  "hop_samples": 512,
+  "feature_columns": [
+    "rms",
+    "zcr",
+    "crest_factor",
+    "spectral_centroid_hz",
+    "spectral_bandwidth_hz",
+    "spectral_flatness"
+  ],
+  "feature_means": [
+    0.018453667540315525,
+    0.11725381382639445,
+    3.1830932143404644,
+    1726.8089736710594,
+    1697.1542226085344,
+    0.0350273905369724
+  ],
+  "normalization_scales": [
+    0.04533501700388781,
+    0.09619276539740783,
+    1.0316093959792647,
+    739.8687821156161,
+    410.61536743270165,
+    0.05528463056500573
+  ],
+  "classes": [
+    {
+      "id": 0,
+      "name": "background"
+    },
+    {
+      "id": 1,
+      "name": "claps"
+    },
+    {
+      "id": 2,
+      "name": "whistle"
+    },
+    {
+      "id": 3,
+      "name": "table_taps"
+    }
+  ],
+  "preprocessing": {
+    "pcm_divisor": 32768.0,
+    "remove_mean": true,
+    "spectral_window": "hann_symmetric",
+    "exclude_dc": true,
+    "flatness_power_floor": 1e-12
+  },
+  "validation_metrics": {
+    "val_accuracy": 0.8730385164051355,
+    "val_balanced_accuracy": 0.8426951591173298,
+    "val_f1_macro": 0.7751432990877063
+  },
+  "test_metrics": {
+    "test_accuracy": 0.8819926981509834,
+    "test_balanced_accuracy": 0.8083630276945715,
+    "test_f1_macro": 0.719864348786341
+  },
+  "versions": {
+    "python": "3.13.5",
+    "numpy": "2.5.5",
+    "scikit_learn": "1.9.1",
+    "joblib": "1.6.0"
+  }
+}
